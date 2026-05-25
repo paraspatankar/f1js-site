@@ -5,7 +5,7 @@ export default function Navbar() {
     <nav className="nav-root" aria-label="Main navigation">
       <Link href="#" className="nav-logo" aria-label="f1js home">
         @paraspatankar/<strong>f1js</strong>
-        <span className="nav-badge">v1.0.1</span>
+        <span className="nav-badge">v1.0.3</span>
       </Link>
 
       <ul className="nav-links" role="list">
